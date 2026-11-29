@@ -34,5 +34,11 @@
     "url": "https://github.com/bypassOS-dev/storage_bypassOS/releases/download/packages/sl-5.02-rootfs.tar.gz",
     "depends": "",
     "sha256": "f48d997fcc35a8be15fa7db7904adfcc34adb83dc54214347208cf54264b5e65"
+  },
+  "nyancat": {
+    "version": "1.2.1",
+    "url": "https://github.com/bypassOS-dev/storage_bypassOS/releases/download/packages/nyancat-pkg.tar.gz",
+    "depends": "",
+    "sha256": "b306069229f748246dd836966a87b8f7c88a1c36d3a1f056824927580f7a154c"
   }
 }  
