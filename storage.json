@@ -3,7 +3,7 @@
     "version": "0.2.0",
     "url": "https://github.com/bypassOS-dev/BlindDPI/releases/download/v0.2.0/blinddpi.tar.gz",
     "depends": "",
-    "sha256": "35248a14c2abfcdd3ed8aa657ec538e6b7c4d4279f2e9c23838eb73da860a600"
+    "sha256": "fe48ecc23fd9725fd239b4bd8ca1588837d9daa8d90e244323f17e0f18a30a62"
   },
   "fastfetch": {
     "version": "2.71.0",
