@@ -17,7 +17,7 @@
     "depends": "",
     "sha256": "3b39f4e9054226037f64754f0cbec18eef60cdd070dfea585bfb75db990742e2"
   },
-  "matrix": {
+  "cmatrix": {
     "version": "2.0",
     "url": "https://github.com/bypassOS-dev/storage_bypassOS/releases/download/packages/matrix-2.0.tar.gz",
     "depends": "",
@@ -35,4 +35,4 @@
     "depends": "",
     "sha256": "f48d997fcc35a8be15fa7db7904adfcc34adb83dc54214347208cf54264b5e65"
   }
-}
+}  
