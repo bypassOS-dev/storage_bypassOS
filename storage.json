@@ -58,5 +58,29 @@
     "url": "https://github.com/bypassOS-dev/storage_bypassOS/releases/download/packages/lazygit-pkg.tar.gz",
     "depends": "",
     "sha256": "5379c0fbd1f9c68771cc2e9f71dc51537f14b1c623a7c5f2cb75bd54ba3d21ab"
+  },
+    "bat": {
+    "version": "0.25.0",
+    "url": "https://github.com/bypassOS-dev/storage_bypassOS/releases/download/packages/bat-pkg.tar.gz",
+    "depends": "",
+    "sha256": "3b46cb4b5e331fe4f792f3f8c12c29bc49fc452d68d680751e8aa9ccd9e3d6ba"
+  },
+  "hyperfine": {
+    "version": "1.19.0",
+    "url": "https://github.com/bypassOS-dev/storage_bypassOS/releases/download/packages/hyperfine-pkg.tar.gz",
+    "depends": "",
+    "sha256": "762b070bc826f22e993bdd1842a480b0bf948cfdd3425f98a5498c42ab2802cd"
+  },
+  "doggo": {
+    "version": "1.0.5",
+    "url": "https://github.com/bypassOS-dev/storage_bypassOS/releases/download/packages/doggo-pkg.tar.gz",
+    "depends": "",
+    "sha256": "a9bb7496bc16d006e02173d5edc0c922bd78f512ef8a708e940aa9e2a183a56a"
+  },
+  "bandwhich": {
+    "version": "0.23.1",
+    "url": "https://github.com/bypassOS-dev/storage_bypassOS/releases/download/packages/bandwhich-pkg.tar.gz",
+    "depends": "",
+    "sha256": "c3b3d467eeb3612fedaec0208a8756b2e215ff5e8143555f28d2d0c48c0102f9"
   }
 }  
